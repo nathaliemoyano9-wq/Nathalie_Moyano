@@ -1,0 +1,48 @@
+# Análisis de Movilidad Urbana y Productividad Económica en Ciudades de LATAM
+
+## 📊 Descripción del Proyecto
+
+Este proyecto analiza la relación entre la movilidad urbana y la productividad económica en ciudades de América Latina, identificando patrones y correlaciones que pueden informar políticas públicas de transporte urbano.
+
+## 🎯 Problema de Negocio
+
+¿Cómo se relaciona la movilidad urbana con la productividad económica en las principales ciudades de América Latina?
+
+## 🔧 Herramientas y Tecnologías Utilizadas
+
+- **Python**: Pandas, NumPy, Matplotlib, Seaborn
+- **Análisis Estadístico**: Correlaciones, regresión lineal
+- **Visualización de Datos**: Gráficos de dispersión, mapas de calor
+- **Jupyter Notebooks**: Desarrollo y documentación del análisis
+
+## 📈 Metodología
+
+1. **Recolección de Datos**: Datos anonimizados de movilidad urbana y indicadores económicos
+2. **Limpieza y Preparación**: Tratamiento de valores faltantes y normalización
+3. **Análisis Exploratorio**: Identificación de patrones y tendencias
+4. **Análisis de Correlación**: Evaluación de relaciones entre variables
+5. **Visualización**: Creación de gráficos interpretativos
+
+## 🔍 Principales Hallazgos
+
+### Distribución del Tráfico
+- La mayoría de ciudades presenta niveles moderados de congestión
+- **Bogotá** destaca como caso extremo con ~1,140 minutos de retraso promedio
+- Distribución sesgada hacia la derecha indica comportamiento homogéneo del tráfico
+
+### Distribución Económica  
+- PIB per cápita distribuido uniformemente entre 1.1-1.6M USD
+- **Buenos Aires y Montevideo** lideran con 1.81M USD per cápita
+- No hay concentración marcada en rangos específicos
+
+### Relación Movilidad-Economía
+- **No existe relación lineal directa** entre congestión y PIB per cápita
+- Factores urbanos específicos (infraestructura, planificación) influyen más que la productividad económica
+- Ciudades con alta economía pueden tener congestión variable
+
+## 📊 Datos Analizados
+
+- **Período**: 2024
+- **Ciudades**: 15 ciudades de LATAM
+- **Países**: Brasil, Colombia, Argentina, Perú, México, Chile, Uruguay
+- **Fuentes**: TomTom Traffic Index + OECD Cities
